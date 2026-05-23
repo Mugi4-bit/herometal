@@ -1,0 +1,8 @@
+node_modules
+dist
+.env
+.netlify
+server/data/quotes.json
+server/uploads/*
+!server/uploads/.gitkeep
+dev-server*.log
